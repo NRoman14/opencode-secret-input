@@ -1,0 +1,23 @@
+{
+  "name": "opencode-personal-secret-entry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./server.mjs",
+    "./tui": "./tui.tsx",
+    "./rpc": "./rpc.mjs"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "2.6.4",
+    "@opentui/core": "0.9.18",
+    "@opentui/solid": "0.9.18",
+    "solid-js": "1.9.17"
+  },
+  "scripts": {
+    "test": "node --test *.test.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/keyring": "2.1.3"
+  }
+}
