@@ -19,32 +19,11 @@
     "types": [
       "node"
     ],
-    "baseUrl": ".",
-    "paths": {
-      "@opencode/plugin/tui": [
-        "../archivos-panel/node_modules/@opencode/plugin/dist/tui/index.d.ts"
-      ],
-      "@opencode/plugin/tui/context": [
-        "../archivos-panel/node_modules/@opencode/plugin/dist/tui/context.d.ts"
-      ],
-      "@opentui/core": [
-        "../archivos-panel/node_modules/@opentui/core/index.d.ts"
-      ],
-      "@opentui/solid": [
-        "../archivos-panel/node_modules/@opentui/solid/index.d.ts"
-      ],
-      "solid-js": [
-        "../archivos-panel/node_modules/solid-js/types/index.d.ts"
-      ],
-      "@opentui/solid/*": [
-        "../archivos-panel/node_modules/@opentui/solid/*"
-      ]
-    },
-    "typeRoots": [
-      "../archivos-panel/node_modules/@types"
-    ]
+    "baseUrl": "."
   },
   "include": [
-    "tui.tsx"
+    "*.ts",
+    "*.tsx",
+    "lib"
   ]
 }
